@@ -2,11 +2,6 @@
 
 Interactive sales dashboard built in **Tableau**, completed as **Task 3** of the SWYNEX Technologies Data Analytics internship.
 
-![Dashboard](dashboard_screenshot.png)
-
-## Live Dashboard
-[View on Tableau Public](PASTE-YOUR-TABLEAU-PUBLIC-LINK-HERE)
-
 ## Objective
 Build a professional, interactive dashboard from the analysed Superstore dataset, with KPIs, charts and filters that communicate the main findings clearly.
 
